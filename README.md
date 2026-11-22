@@ -1,32 +1,14 @@
+```sh
+npx skills@latest add Lancetnik/skills
+```
+
 # Agent skills
 
-[**pr-review**](skills/pr-review/SKILL.md) is the entry point for maintainers. Invoke it explicitly to understand why a PR exists, how it changes behavior, and what matters before merging. It calls `review` and presents the findings with focused examples.
+[**pr-review**](skills/pr-review/SKILL.md) is the entry point for maintainers. Invoke it explicitly to understand why a PR exists, how it changes behavior, and what matters before merging. It calls `review` and presents the findings with focused examples. Select both skills during installation.
 
 [**review**](skills/review/SKILL.md) gives coding agents actionable findings under Spec, Regressions, Bugs, Tests, and Standards. It includes the reviewed commits, code locations, evidence, and separate impact and likelihood ratings for concrete failures.
 
 [**blast-radius**](skills/blast-radius/SKILL.md) traces what a change could break beyond the diff and runs the affected code to test the assumption that makes the change safe.
-
-## Installation
-
-Run these commands from your project's root directory and select your coding agent when prompted.
-
-For maintainer-facing PR reviews, install `pr-review` with its required `review` skill.
-
-```sh
-npx skills add Lancetnik/skills --skill pr-review --skill review
-```
-
-For agent-to-agent reviews, install `review` on its own.
-
-```sh
-npx skills add Lancetnik/skills --skill review
-```
-
-To include downstream impact analysis, install `blast-radius` as well.
-
-```sh
-npx skills add Lancetnik/skills --skill blast-radius
-```
 
 ## Usage
 

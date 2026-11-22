@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Lancetnik
+Copyright (c) 2026 Matt Pocock
+Copyright (c) 2026 MrZoyo
+Copyright (c) 2026 Lauren Tan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party sources
+
+skills/review is adapted from Matt Pocock's code-review skill.
+  Source https://github.com/mattpocock/skills/blob/abeeaf95660ba9e8b7c753eb38f441ca707a8823/skills/engineering/code-review/SKILL.md
+  MIT license https://github.com/mattpocock/skills/blob/abeeaf95660ba9e8b7c753eb38f441ca707a8823/LICENSE
+
+The guidance on independent test expectations, redundant tests, and fallback
+error handling in skills/review draws on MrZoyo's deslop skill.
+  Source https://github.com/MrZoyo/deslop-GPT/blob/main/skills/deslop/SKILL.md
+  MIT license https://github.com/MrZoyo/deslop-GPT/blob/main/LICENSE
+
+skills/blast-radius is adapted from Lauren Tan's pstack plugin.
+  Source https://github.com/cursor/plugins/blob/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/pstack/skills/blast-radius/SKILL.md
+  MIT license https://raw.githubusercontent.com/cursor/plugins/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/pstack/LICENSE

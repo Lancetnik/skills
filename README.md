@@ -8,19 +8,25 @@
 
 ## Installation
 
-From the target project, install `pr-review` together with its required `review` skill. For agent-to-agent reviews alone, select just `--skill review`. Select your agent when prompted.
+Run these commands from your project's root directory and select your coding agent when prompted.
+
+For maintainer-facing PR reviews, install `pr-review` with its required `review` skill.
 
 ```sh
-npx skills add /path/to/this/repository --skill pr-review review
+npx skills add Lancetnik/skills --skill pr-review --skill review
+```
+
+For agent-to-agent reviews, install `review` on its own.
+
+```sh
+npx skills add Lancetnik/skills --skill review
 ```
 
 To include downstream impact analysis, install `blast-radius` as well.
 
 ```sh
-npx skills add /path/to/this/repository --skill blast-radius
+npx skills add Lancetnik/skills --skill blast-radius
 ```
-
-To install from GitHub, replace the local path with `owner/repository`.
 
 ## Usage
 

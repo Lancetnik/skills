@@ -4,6 +4,7 @@ Copyright (c) 2026 Lancetnik
 Copyright (c) 2026 Matt Pocock
 Copyright (c) 2026 MrZoyo
 Copyright (c) 2026 Lauren Tan
+Copyright (c) 2026 HumanLayer
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -37,3 +38,7 @@ error handling in skills/review draws on MrZoyo's deslop skill.
 skills/blast-radius is adapted from Lauren Tan's pstack plugin.
   Source https://github.com/cursor/plugins/blob/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/pstack/skills/blast-radius/SKILL.md
   MIT license https://raw.githubusercontent.com/cursor/plugins/7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9/pstack/LICENSE
+
+skills/show-me is adapted from HumanLayer's show-me skill.
+  Source https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md
+  MIT license https://github.com/humanlayer/skills/blob/main/LICENSE

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # PR review
 
-Invoke the installed `review` skill once with the user's PR or Git reference, requirements, and any stated focus. In a file-based agent, open the installed `review/SKILL.md` and execute its workflow. Use its completed report as the source for the explanation. If `review` is missing, tell the user which skill to install. If the review stops early or cannot assess part of the change, carry that limitation into the answer.
+Invoke the installed `review` skill once with the user's PR or Git reference, requirements, and any stated focus. If `review` is missing, tell the user which skill to install.
 
 ## Explain the change
 

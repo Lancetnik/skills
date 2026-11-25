@@ -45,3 +45,9 @@ Each smell reads *what it is* → *how to fix*; match it against the diff:
 - **Message Chains**: long `a.b().c().d()` navigation the caller shouldn't depend on. → hide the walk behind one method on the first object.
 - **Middle Man**: a class or function that mostly just delegates onward. → cut it, call the real target direct.
 - **Refused Bequest**: a subclass or implementer that ignores or overrides most of what it inherits. → drop the inheritance, use composition.
+
+The last three following smells extend the Fowler baseline with lean checks. They double as simplification recommendations: proposing that code be deleted, merged, or replaced by a platform call is a finding in its own right and needs no operational failure scenario. When two fixes are otherwise equal, prefer the one that deletes code.
+
+- **Reinvented Wheel**: a new dependency or hand-rolled helper for what the standard library or platform already provides. → use the platform and delete the extra code, unless a documented repo standard prefers the library.
+- **Near Copies**: drifted implementations of the same job that must change together. → merge them and make the difference data; if the repo already has a helper for the shape, call it where it lives instead of adding another.
+- **Mixed Jobs**: one function or class doing several unrelated jobs, so it is hard to read or test. → split by job, never by line count; do not extract helpers that only shorten a function.

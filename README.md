@@ -18,6 +18,10 @@ npx skills@latest add Lancetnik/skills
 
 If your spec lives in an issue tracker, tell the agent how to fetch the issue. One reviewer checks [requirements and behavior](skills/review/references/behavior.md). The other checks [tests and coding standards](skills/review/references/tests-and-standards.md).
 
+[**spec-review**](skills/engineering/spec-review/SKILL.md) audits a specification against its originating discussion and project rules. A fresh, read-only subagent finds decision drift, unapproved choices, ambiguities, and conflicts. The main session resolves questions with the user, repairs the spec and related tickets, and requests a closure review. It can be invoked directly or as a checkpoint during grilling.
+
+> Use $spec-review on docs/spec.md and its implementation tickets against our discussion. Run an independent reviewer, bring the unresolved questions back here, then update the documents after we agree.
+
 ## Supporting skills
 
 [**blast-radius**](skills/blast-radius/SKILL.md) traces what a change could break beyond the diff and runs the affected code to test the assumption that makes the change safe.

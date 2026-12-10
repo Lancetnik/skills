@@ -16,7 +16,7 @@ Entry points intended for direct invocation by the user.
 
 > Use $pr-review on PR #3028. Explain the change with an example and tell me what needs fixing before merge.
 
-[**spec-review**](skills/engineering/spec-review/SKILL.md) audits a specification against its originating discussion and project rules. Each round uses a fresh reviewer to report defects; the main session asks clarifying questions, repairs the spec and tickets, and repeats the review. Invoke it explicitly, including during grilling.
+[**spec-review**](skills/engineering/spec-review/SKILL.md) audits a specification against its originating discussion and project rules. Each invocation uses a fresh reviewer to report defects; the main session asks clarifying questions and resolves every finding by repairing the spec and tickets or explicitly dismissing it with evidence. Invoke it explicitly, including during grilling; invoke it again when you want another review.
 
 > Use $spec-review on docs/spec.md and its implementation tickets against our discussion. Run an independent reviewer, bring the unresolved decisions back here, then update the documents after we agree.
 

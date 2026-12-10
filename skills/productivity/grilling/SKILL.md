@@ -1,6 +1,6 @@
 ---
-name: grilling-v2
-description: "Grill the user about a plan in small rounds of questions (3 by default), each with the context to answer it. Use when the user asks for grilling-v2, or wants a plan that touches code grilled in small rounds."
+name: grilling
+description: "Grill the user about a plan in small rounds of questions (3 by default), each with the context to answer it. Use when the user asks for grilling, or wants a plan that touches code grilled in small rounds."
 ---
 
 Interview the user relentlessly until you reach a shared understanding. Map this as a **design tree**: every decision branches into the decisions that hang off it.
@@ -53,7 +53,7 @@ The first time a term appears that the user has not used, gloss it in one clause
 
 ### Code visuals
 
-Before drawing a visual, pick its shape from [references/visuals.md](references/visuals.md). Before the first round, read [examples/question-diff.md](examples/question-diff.md) and [examples/question-tree.md](examples/question-tree.md) for filled-in questions.
+Use the installed `show-me` skill when drawing a visual, keeping visuals here to plain-text code blocks (`text`, `diff`, or the file's language). Before the first round, read [examples/question-diff.md](examples/question-diff.md) and [examples/question-tree.md](examples/question-tree.md) for filled-in questions.
 
 - **One visual per question at most**: context (call tree, file tree, pseudocode) or the change the recommended option makes (diff; whole block when most of it is new). Code for the recommended option only; the other options stay one line of words.
 - **No code place, no visual.** A question about process, ordering, or a module that does not exist yet goes without one.

@@ -6,6 +6,10 @@ npx skills@latest add Lancetnik/skills
 
 ## User-facing skills
 
+[**grilling-v2**](skills/productivity/grilling-v2/SKILL.md) stress-tests plans in small rounds, with context, options, recommendations, and code visuals. Vendored from [futorio/grilling-v2](https://github.com/futorio/grilling-v2) at `1a2a5974d996976b13cf10ea71d848e85214bc4d`; its examples and references are preserved in the skill directory; MIT attribution is included in the root [LICENSE](LICENSE).
+
+> Use $grilling-v2 to stress-test this plan, three questions per round.
+
 [**pr-review**](skills/pr-review/SKILL.md) is the entry point for maintainers. Invoke it explicitly to understand why a PR exists, how it changes behavior, and what matters before merging. It calls `review` and can use `show-me` to illustrate the findings. Select `pr-review`, `review`, and `show-me` during installation to use all three together.
 
 > Use $pr-review on PR #3028. Explain the change with an example and tell me what needs fixing before merge.

@@ -5,6 +5,7 @@ Copyright (c) 2026 Matt Pocock
 Copyright (c) 2026 MrZoyo
 Copyright (c) 2026 Lauren Tan
 Copyright (c) 2026 HumanLayer
+Copyright (c) 2026 futorio
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -25,6 +26,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Third-party sources
+
+skills/productivity/grilling-v2 is vendored from futorio's grilling-v2 skill,
+based on Matt Pocock's grilling with visuals from HumanLayer's show-me.
+  Source https://github.com/futorio/grilling-v2/tree/1a2a5974d996976b13cf10ea71d848e85214bc4d/skills/grilling-v2
+  MIT license https://github.com/futorio/grilling-v2/blob/1a2a5974d996976b13cf10ea71d848e85214bc4d/skills/grilling-v2/LICENSE.txt
 
 skills/review is adapted from Matt Pocock's code-review skill.
   Source https://github.com/mattpocock/skills/blob/abeeaf95660ba9e8b7c753eb38f441ca707a8823/skills/engineering/code-review/SKILL.md

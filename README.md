@@ -46,16 +46,35 @@ If your spec lives in an issue tracker, tell the agent how to fetch the issue. O
 
 Read left to right: entry point, called skill, then deeper calls. Shared skills appear once.
 
-```text
-USER                  WORKFLOW              REVIEW              SUPPORT
-  +-----------------> pr-review ----------> review ------------> blast-radius
-  |                      |                    ^
-  |                      +-------------------------------------> show-me
-  +-----------------> grilling -------------------------------->   ^
-  +-----------------> spec-review             |
-  `-----------------> repo-tidy               |
-                                              |
-AGENT ----------------------------------------+
+```mermaid
+flowchart LR
+    subgraph entry[Entry points]
+        user([User])
+        agent([Agent])
+    end
+    subgraph workflows[Workflows]
+        pr[pr-review]
+        grilling[grilling]
+        spec[spec-review]
+        tidy[repo-tidy]
+    end
+    subgraph reviewing[Review]
+        review[review]
+    end
+    subgraph supporting[Supporting skills]
+        blast[blast-radius]
+        show[show-me]
+    end
+
+    user --> pr
+    user --> grilling
+    user --> spec
+    user --> tidy
+    agent --> review
+    pr --> review
+    review -.->|when installed| blast
+    pr -.->|optional visuals| show
+    grilling -.->|when drawing visuals| show
 ```
 
 `pr-review` requires `review`. Its behavior reviewer invokes `blast-radius` on every review when installed. `pr-review` optionally uses `show-me` for explanations; `grilling` uses it when drawing visuals. Agents can also invoke supporting skills directly.
